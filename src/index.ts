@@ -1,3 +1,2 @@
-const course: string = 'Jarif Husain Fateen'
-
+const course = 'Jarif Husain Fateen'
 console.log(course)
